@@ -66,7 +66,7 @@
 
 The Open Geospatial Consortium is the standards body for geospatial interoperability — a member-funded consortium founded in 1994 and headquartered in the United States, with 362 member organizations plus 159 individual members across government, commercial, academic and non-profit sectors. OGC wrote the web-mapping layer the public sector has run on for two decades — WMS, WFS, WCS, WMTS and CSW, the OWS suite — and is now replacing it with the OGC API family: a set of resource-oriented, OpenAPI-described standards sharing a common core, of which eleven are approved (Features, Common, EDR, Tiles, Processes, Maps, Moving Features, Records, Connected Systems, DGGS and SensorThings) and seven more are in draft. Its API posture is genuinely open where it counts and closed where most standards bodies are: every adopted standard is a free download, the schemas and OpenAPI documents are served anonymously from schemas.opengis.net, and drafting happens in public on GitHub across 361 repositories — while portal.ogc.org, where Technical Committee documents, votes and delegate rosters live, returns HTTP 401 to the public. OGC runs a compliance and certification programme (CITE) and publishes its active member roster as a CSV, which is unusual and makes the coalition measurable. The distinction this repo keeps is that OGC publishes SPECIFICATIONS, not services: the contracts here have templated servers and describe what a conformant implementation must offer, so they must never be read as a callable API.
 
-**Areas:** OGC · OGC API · Geospatial · GIS · Standards · Specification · Interoperability · WMS · WFS · WMTS · SensorThings · Earth Observation
+**Areas:** OGC · OGC API · Geospatial · GIS · Standards · Specification · Interoperability · WMS · WFS · WMTS · Sensor Things · Earth Observation
 
 ## Open Geospatial Consortium (OGC) on APIs.io
 
@@ -74,16 +74,12 @@ Everything profiled for Open Geospatial Consortium (OGC) is published on APIs.io
 
 ### APIs (45)
 
-- [Open Geospatial Consortium (OGC) Capabilities API](https://apis.io/apis/ogc/ogc-capabilities-api/) — Essential characteristics of the information available from the API.
 - [Open Geospatial Consortium (OGC) Collection API](https://apis.io/apis/ogc/ogc-collection-api/) — description of a catalog offered by this API
 - [Open Geospatial Consortium (OGC) Collection data queries API](https://apis.io/apis/ogc/ogc-collection-data-queries-api/) — Data queries available.
 - [Open Geospatial Consortium (OGC) Collection metadata API](https://apis.io/apis/ogc/ogc-collection-metadata-api/) — Description of the information available from the collections
-- [Open Geospatial Consortium (OGC) Collections API](https://apis.io/apis/ogc/ogc-collections-api/) — The Collections API from Open Geospatial Consortium (OGC) — 2 operation(s) for collections.
-- [Open Geospatial Consortium (OGC) Conformance API](https://apis.io/apis/ogc/ogc-conformance-api/) — The Conformance API from Open Geospatial Consortium (OGC) — 1 operation(s) for conformance.
 - [Open Geospatial Consortium (OGC) Conformance Declaration API](https://apis.io/apis/ogc/ogc-conformancedeclaration-api/) — The ConformanceDeclaration API from Open Geospatial Consortium (OGC) — 1 operation(s) for conformancedeclaration.
 - [Open Geospatial Consortium (OGC) Coverage Tiles API](https://apis.io/apis/ogc/ogc-coverage-tiles-api/) — The Coverage Tiles API from Open Geospatial Consortium (OGC) — 3 operation(s) for coverage tiles.
 - [Open Geospatial Consortium (OGC) Custom Projection CRS API](https://apis.io/apis/ogc/ogc-custom-projection-crs-api/) — The Custom Projection CRS API from Open Geospatial Consortium (OGC) — 1 operation(s) for custom projection crs.
-- [Open Geospatial Consortium (OGC) Data Collections API](https://apis.io/apis/ogc/ogc-data-collections-api/) — The Data Collections API from Open Geospatial Consortium (OGC) — 2 operation(s) for data collections.
 - [Open Geospatial Consortium (OGC) DGGRS Description API](https://apis.io/apis/ogc/ogc-dggrs-description-api/) — The DGGRS Description API from Open Geospatial Consortium (OGC) — 6 operation(s) for dggrs description.
 - [Open Geospatial Consortium (OGC) DGGS Data Retrieval API](https://apis.io/apis/ogc/ogc-dggs-data-retrieval-api/) — The DGGS Data Retrieval API from Open Geospatial Consortium (OGC) — 2 operation(s) for dggs data retrieval.
 - [Open Geospatial Consortium (OGC) DGGS Zone Query API](https://apis.io/apis/ogc/ogc-dggs-zone-query-api/) — The DGGS Zone Query API from Open Geospatial Consortium (OGC) — 2 operation(s) for dggs zone query.
@@ -93,8 +89,6 @@ Everything profiled for Open Geospatial Consortium (OGC) is published on APIs.io
 - [Open Geospatial Consortium (OGC) Instance data queries API](https://apis.io/apis/ogc/ogc-instance-data-queries-api/) — Data queries available on instances of the collection.
 - [Open Geospatial Consortium (OGC) Instance metadata API](https://apis.io/apis/ogc/ogc-instance-metadata-api/) — Description of the information available from the instances of a collection
 - [Open Geospatial Consortium (OGC) Job List API](https://apis.io/apis/ogc/ogc-joblist-api/) — The JobList API from Open Geospatial Consortium (OGC) — 1 operation(s) for joblist.
-- [Open Geospatial Consortium (OGC) Landing Page API](https://apis.io/apis/ogc/ogc-landing-page-api/) — The Landing Page API from Open Geospatial Consortium (OGC) — 1 operation(s) for landing page.
-- [Open Geospatial Consortium (OGC) Map Tiles API](https://apis.io/apis/ogc/ogc-map-tiles-api/) — The Map Tiles API from Open Geospatial Consortium (OGC) — 12 operation(s) for map tiles.
 - [Open Geospatial Consortium (OGC) Maps API](https://apis.io/apis/ogc/ogc-maps-api/) — The Maps API from Open Geospatial Consortium (OGC) — 4 operation(s) for maps.
 - [Open Geospatial Consortium (OGC) Moving Feature Collection API](https://apis.io/apis/ogc/ogc-movingfeaturecollection-api/) — Collections of moving features to be logically managed by a user.
 - [Open Geospatial Consortium (OGC) Moving Features API](https://apis.io/apis/ogc/ogc-movingfeatures-api/) — Moving feature data, including the temporal geometry, temporal properties, etc.
@@ -108,40 +102,110 @@ Everything profiled for Open Geospatial Consortium (OGC) is published on APIs.io
 - [Open Geospatial Consortium (OGC) Temporal Geometry API](https://apis.io/apis/ogc/ogc-temporalgeometry-api/) — The spatial change over time (temporal geometry), representing the movement of the rigid or nonrigid body of a feature.
 - [Open Geospatial Consortium (OGC) Temporal Geometry Query API](https://apis.io/apis/ogc/ogc-temporalgeometryquery-api/) — Queryable resources for the temporal primitive geometry.
 - [Open Geospatial Consortium (OGC) Temporal Property API](https://apis.io/apis/ogc/ogc-temporalproperty-api/) — The thematic change over time (temporal property), representing the variation of the value of any descriptive characteristic of a feature.
-- [Open Geospatial Consortium (OGC) Tiling Schemes API](https://apis.io/apis/ogc/ogc-tiling-schemes-api/) — The Tiling Schemes API from Open Geospatial Consortium (OGC) — 2 operation(s) for tiling schemes.
 - [Open Geospatial Consortium (OGC) Vector Tiles API](https://apis.io/apis/ogc/ogc-vector-tiles-api/) — The Vector Tiles API from Open Geospatial Consortium (OGC) — 12 operation(s) for vector tiles.
-- [Open Geospatial Consortium (OGC) All Collections API](https://apis.io/apis/ogc/ogc-all-collections-api/) — The All Collections API from Open Geospatial Consortium (OGC) — 1 operation(s) for all collections.
 - [Open Geospatial Consortium (OGC) Coverage Collections API](https://apis.io/apis/ogc/ogc-coverage-collections-api/) — The Coverage Collections API from Open Geospatial Consortium (OGC) — 1 operation(s) for coverage collections.
 - [Open Geospatial Consortium (OGC) Dggs API](https://apis.io/apis/ogc/ogc-dggs-api/) — The Dggs API from Open Geospatial Consortium (OGC) — 1 operation(s) for dggs.
 - [Open Geospatial Consortium (OGC) OGC API Discrete Global Grid Systems API](https://apis.io/apis/ogc/ogc-ogc-api-discrete-global-grid-systems-api/) — The OGC API Discrete Global Grid Systems API from Open Geospatial Consortium (OGC) — 1 operation(s) for ogc api discrete global grid systems.
 - [Open Geospatial Consortium (OGC) OGC API Maps API](https://apis.io/apis/ogc/ogc-ogc-api-maps-api/) — The OGC API Maps API from Open Geospatial Consortium (OGC) — 1 operation(s) for ogc api maps.
 - [Open Geospatial Consortium (OGC) OGC API Tiles API](https://apis.io/apis/ogc/ogc-ogc-api-tiles-api/) — The OGC API Tiles API from Open Geospatial Consortium (OGC) — 1 operation(s) for ogc api tiles.
-- [Open Geospatial Consortium (OGC) Styles API](https://apis.io/apis/ogc/ogc-styles-api/) — The Styles API from Open Geospatial Consortium (OGC) — 1 operation(s) for styles.
-- [Open Geospatial Consortium (OGC) Tile Matrix Sets API](https://apis.io/apis/ogc/ogc-tilematrixsets-api/) — The TileMatrixSets API from Open Geospatial Consortium (OGC) — 1 operation(s) for tilematrixsets.
 - [Open Geospatial Consortium (OGC) VectorTiles Collections API](https://apis.io/apis/ogc/ogc-vectortiles-collections-api/) — The VectorTiles Collections API from Open Geospatial Consortium (OGC) — 1 operation(s) for vectortiles collections.
+- [Open Geospatial Consortium (OGC) All Collections API](https://apis.io/apis/ogc/ogc-all-collections-api/) — The All Collections API from Open Geospatial Consortium (OGC), for all collections.
+- [Open Geospatial Consortium (OGC) Capabilities API](https://apis.io/apis/ogc/ogc-capabilities-api/) — Essential characteristics of the information available from the API.
+- [Open Geospatial Consortium (OGC) Collections API](https://apis.io/apis/ogc/ogc-collections-api/) — The Collections API from Open Geospatial Consortium (OGC), for collections.
+- [Open Geospatial Consortium (OGC) Conformance API](https://apis.io/apis/ogc/ogc-conformance-api/) — The Conformance API from Open Geospatial Consortium (OGC), for conformance.
+- [Open Geospatial Consortium (OGC) Data Collections API](https://apis.io/apis/ogc/ogc-data-collections-api/) — The Data Collections API from Open Geospatial Consortium (OGC), for data collections.
+- [Open Geospatial Consortium (OGC) Landing Page API](https://apis.io/apis/ogc/ogc-landing-page-api/) — The Landing Page API from Open Geospatial Consortium (OGC), for landing page.
+- [Open Geospatial Consortium (OGC) Map Tiles API](https://apis.io/apis/ogc/ogc-map-tiles-api/) — The Map Tiles API from Open Geospatial Consortium (OGC), for map tiles.
+- [Open Geospatial Consortium (OGC) Styles API](https://apis.io/apis/ogc/ogc-styles-api/) — The Styles API from Open Geospatial Consortium (OGC), for styles.
+- [Open Geospatial Consortium (OGC) Tile Matrix Sets API](https://apis.io/apis/ogc/ogc-tilematrixsets-api/) — The TileMatrixSets API from Open Geospatial Consortium (OGC), for tilematrixsets.
+- [Open Geospatial Consortium (OGC) Tiling Schemes API](https://apis.io/apis/ogc/ogc-tiling-schemes-api/) — The Tiling Schemes API from Open Geospatial Consortium (OGC), for tiling schemes.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Ogc Webhooks](https://apis.io/asyncapis/ogc/ogc-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Open Geospatial Consortium (OGC) Agentic Access](https://apis.io/agentic-access/ogc/ogc-agentic-access/)
+
+#### JSON Schema (8)
+
+The data models the API reads and writes.
+
+- [collection-body](https://apis.io/schemas/ogc/ogc-collection-body/)
+- [functions](https://apis.io/schemas/ogc/ogc-functions/)
+- [MF-JSON MovingFeatureCollection](https://apis.io/schemas/ogc/ogc-moving-feature-collection/)
+- [MF-JSON MovingFeature](https://apis.io/schemas/ogc/ogc-moving-feature-mfjson/)
+- [MF-JSON TemporalPrimitiveGeometry](https://apis.io/schemas/ogc/ogc-temporal-primitive-geometry/)
+- [temporalPrimitiveValue](https://apis.io/schemas/ogc/ogc-temporal-primitive-value/)
+- [MF-JSON TemporalProperties](https://apis.io/schemas/ogc/ogc-temporal-properties-mfjson/)
+- [Information for a specific Discrete Global Grid System zone](https://apis.io/schemas/ogc/ogc-zone-info/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ogc Context](https://apis.io/jsonld/ogc/ogc-context/)
+
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Open Geospatial Consortium (OGC) Coverage Collections Api Certification Overlay](https://apis.io/overlays/ogc/ogc-coverage-collections-api-certification-overlay/)
+- [Open Geospatial Consortium (OGC) Dggrs Description Api Certification Overlay](https://apis.io/overlays/ogc/ogc-dggrs-description-api-certification-overlay/)
+- [Open Geospatial Consortium (OGC) Dggs Data Retrieval Api Certification Overlay](https://apis.io/overlays/ogc/ogc-dggs-data-retrieval-api-certification-overlay/)
+- [Open Geospatial Consortium (OGC) Dggs Zone Query Api Certification Overlay](https://apis.io/overlays/ogc/ogc-dggs-zone-query-api-certification-overlay/)
+- [Open Geospatial Consortium (OGC) Map Tiles Api Certification Overlay](https://apis.io/overlays/ogc/ogc-map-tiles-api-certification-overlay/)
+- [Open Geospatial Consortium (OGC) Maps Api Certification Overlay](https://apis.io/overlays/ogc/ogc-maps-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Open Geospatial Consortium (OGC) API Rules](https://apis.io/rules/ogc/ogc-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Open Geospatial Consortium (OGC) Authentication](https://apis.io/security/ogc/ogc-authentication/)
+- [Open Geospatial Consortium (OGC) Domain Security](https://apis.io/security/ogc/ogc-domain-security/)
+- [Open Geospatial Consortium (OGC) Vulnerability Disclosure](https://apis.io/security/ogc/ogc-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.ogc.org/)
+- [Documentation](https://developer.ogc.org/)
+- [Sign up](https://www.ogc.org/compliance/register-your-product/)
+- [Support](https://support.ogc.org/portal/en/home)
 - [Blog](https://www.ogc.org/news/)
+- [Privacy policy](https://www.ogc.org/about-ogc/privacy-policy/)
 - [GitHub](https://github.com/opengeospatial)
 
 ## API Evangelist rating
 
-**Kin Score 18.3** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 22.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 53.6 |
-| Contract quality | 52.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 18.4 |
+| Discoverability | 60.7 |
+| Contract quality | 57.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 2.4 |
 | Access clarity | 0.0 |
 
-**Agent readiness 29.1** — agent-ready
+**Agent readiness 44.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -149,21 +213,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | negotiable (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | documented (partial credit) |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
